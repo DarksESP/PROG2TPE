@@ -1,0 +1,8 @@
+
+/EN EL README.MD HAY UNA EXPLICACIÓN DETALLADA DEL FUNCIONAMIENTO 
+<filas> <columnas>
+VMV..
+..V..
+.....
+5      ← cantidad de generaciones
+300    ← tiempo entre generaciones (ms)
