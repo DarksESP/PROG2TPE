@@ -1,3 +1,6 @@
+
+NOMBRE Y APELLIDO: HERNÁN LUIS VALEA
+
 🧩 README – Juego de la Vida 
 📌 Descripción general
 
